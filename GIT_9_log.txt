@@ -1,0 +1,123 @@
+commit 4eb1c9f8c045bc0eb37d76cc2aa91a592c13c7d3
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 17:56:41 2026 +0000
+
+    GIT_8: cherry-pick zakonczony
+
+commit 1f074cc5b920c1add387c817abd714cb4dbd3afb
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 17:55:52 2026 +0000
+
+    GIT_8: cherry-pick
+
+commit 4b7efef4f1daee6ed208bdc7128dccecde2dd77b
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 17:55:40 2026 +0000
+
+    GIT_8: rebase
+
+commit fd7831964eb069324f54131b3dc69b52cf17f54e
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 17:54:43 2026 +0000
+
+    GIT_8: stan repozytorium
+    
+    GIT_8: uzupełnienie
+
+commit 756d99756cb0e9e2be6bc01508e40d9e69f87538
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 17:54:14 2026 +0000
+
+    GIT_8: przywrocone zmiany ze stash
+
+commit aefa2162704fd981e28eb1d95f624f964e5d8b0a
+Merge: 3458851 c2ebcaf
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 17:54:14 2026 +0000
+
+    Merge branch 'test'
+
+commit 3458851ea9a0866557d7cc79eb29cbf727c76dcb
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 17:54:14 2026 +0000
+
+    GIT_8: lista stash
+
+commit c2ebcafc4a55db068447eae8d8d76de40454c993
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 17:54:14 2026 +0000
+
+    GIT_8: roznice commitow
+
+commit ce61f43082123ffe13a46e2fe56b194b066ee394
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 17:54:14 2026 +0000
+
+    GIT_8: historia na test
+
+commit a9e774aa5678bae0ea560ccfb9f299a1df086b98
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:48:16 2026 +0000
+
+    GIT_7: historia galezi
+
+commit 9c145e8414d0a38e2e2a41c5c6d42db01bbc0804
+Merge: 17d5bba 1324ef3
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:48:16 2026 +0000
+
+    GIT_7: rozwiazanie konfliktu
+
+commit 1324ef39fd38f886891f8d76dff58bcea3f4b09a
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:46:33 2026 +0000
+
+    GIT_7: zmiana README na test
+
+commit 17d5bba66466cf0d9e4d16aff4c8acec383cdb87
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:46:33 2026 +0000
+
+    GIT_7: zmiana README na main
+
+commit 39cb611b374a086fcac8c7e31cfd10c19a197713
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:46:15 2026 +0000
+
+    GIT_7: pliki na galezi test
+
+commit baf9ced8296333b3f5ad57d7506607155f6a48b7
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:43:19 2026 +0000
+
+    GIT_6: historia rewizji
+
+commit defecc1d55cdf82d8ce101cc403c2d7af34a8e5e
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:42:31 2026 +0000
+
+    GIT_5: opis zmian z git diff
+
+commit 2cc1fff4491fd98774ae0334eeddc4f95d853517
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:13:54 2026 +0000
+
+    GIT_4: dodano README
+
+commit e8e4ea2602be61a9c11989fdec47c42eff0d1b99
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:13:36 2026 +0000
+
+    GIT_4: usuwanie i przywracanie plikow
+
+commit 1e6b6716c74a095b3974f06261b1d5817cf912a2
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:12:49 2026 +0000
+
+    GIT_4: dodano pliki statusu
+
+commit c64b4bde7744233db68920aa23114470f7851d7f
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:12:49 2026 +0000
+
+    GIT_4: dodano wersje GIT i pomysl
