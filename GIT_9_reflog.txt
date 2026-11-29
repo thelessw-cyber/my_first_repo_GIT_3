@@ -1,0 +1,40 @@
+b7ea436 HEAD@{0}: commit: GIT_9: historia po resecie
+4eb1c9f HEAD@{1}: reset: moving to HEAD~1
+294089d HEAD@{2}: commit: GIT_9: historia przed resetem
+4eb1c9f HEAD@{3}: checkout: moving from main to main
+4eb1c9f HEAD@{4}: commit: GIT_8: cherry-pick zakonczony
+1f074cc HEAD@{5}: cherry-pick: GIT_8: cherry-pick
+4b7efef HEAD@{6}: checkout: moving from test to main
+50229fa HEAD@{7}: commit: GIT_8: cherry-pick
+c2ebcaf HEAD@{8}: checkout: moving from main to test
+4b7efef HEAD@{9}: commit: GIT_8: rebase
+fd78319 HEAD@{10}: rebase (finish): returning to refs/heads/main
+fd78319 HEAD@{11}: rebase (squash): GIT_8: stan repozytorium
+fce7e28 HEAD@{12}: rebase (start): checkout HEAD~2
+7b6f2c6 HEAD@{13}: commit: GIT_8: uzupełnienie
+fce7e28 HEAD@{14}: commit: GIT_8: stan repozytorium
+756d997 HEAD@{15}: commit: GIT_8: przywrocone zmiany ze stash
+aefa216 HEAD@{16}: reset: moving to HEAD
+aefa216 HEAD@{17}: merge test: Merge made by the 'ort' strategy.
+3458851 HEAD@{18}: checkout: moving from test to main
+c2ebcaf HEAD@{19}: commit: GIT_8: roznice commitow
+ce61f43 HEAD@{20}: commit: GIT_8: historia na test
+1324ef3 HEAD@{21}: checkout: moving from main to test
+3458851 HEAD@{22}: commit: GIT_8: lista stash
+a9e774a HEAD@{23}: reset: moving to HEAD
+a9e774a HEAD@{24}: checkout: moving from main to main
+a9e774a HEAD@{25}: commit: GIT_7: historia galezi
+9c145e8 HEAD@{26}: commit (merge): GIT_7: rozwiazanie konfliktu
+17d5bba HEAD@{27}: checkout: moving from test to main
+1324ef3 HEAD@{28}: commit: GIT_7: zmiana README na test
+39cb611 HEAD@{29}: checkout: moving from main to test
+17d5bba HEAD@{30}: commit: GIT_7: zmiana README na main
+baf9ced HEAD@{31}: checkout: moving from test to main
+39cb611 HEAD@{32}: commit: GIT_7: pliki na galezi test
+baf9ced HEAD@{33}: checkout: moving from main to test
+baf9ced HEAD@{34}: commit: GIT_6: historia rewizji
+defecc1 HEAD@{35}: commit: GIT_5: opis zmian z git diff
+2cc1fff HEAD@{36}: commit: GIT_4: dodano README
+e8e4ea2 HEAD@{37}: commit: GIT_4: usuwanie i przywracanie plikow
+1e6b671 HEAD@{38}: commit: GIT_4: dodano pliki statusu
+c64b4bd HEAD@{39}: commit (initial): GIT_4: dodano wersje GIT i pomysl
