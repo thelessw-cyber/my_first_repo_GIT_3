@@ -1,0 +1,6 @@
+Dokonano poniższych zmian:
+
+* "drugi_plik.txt": nowy plik, gdzie dodano 2 linie: tekst „Lorem ipsum…” i pustą linię.
+* "nowy_plik.txt": dodano jedną linię, "hello world".
+* Nic nie zostało usunięte.
+
