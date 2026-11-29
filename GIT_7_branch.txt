@@ -1,0 +1,12 @@
+*   9c145e8 GIT_7: rozwiazanie konfliktu
+|\  
+| * 1324ef3 GIT_7: zmiana README na test
+| * 39cb611 GIT_7: pliki na galezi test
+* | 17d5bba GIT_7: zmiana README na main
+|/  
+* baf9ced GIT_6: historia rewizji
+* defecc1 GIT_5: opis zmian z git diff
+* 2cc1fff GIT_4: dodano README
+* e8e4ea2 GIT_4: usuwanie i przywracanie plikow
+* 1e6b671 GIT_4: dodano pliki statusu
+* c64b4bd GIT_4: dodano wersje GIT i pomysl
