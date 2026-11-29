@@ -1,0 +1,53 @@
+diff --git a/GIT_8_log.txt b/GIT_8_log.txt
+new file mode 100644
+index 0000000..5ae9689
+--- /dev/null
++++ b/GIT_8_log.txt
+@@ -0,0 +1,47 @@
++commit 1324ef39fd38f886891f8d76dff58bcea3f4b09a
++Author: Weronika Drobniak <thelessw@gmail.com>
++Date:   Sun Nov 29 16:46:33 2026 +0000
++
++    GIT_7: zmiana README na test
++
++commit 39cb611b374a086fcac8c7e31cfd10c19a197713
++Author: Weronika Drobniak <thelessw@gmail.com>
++Date:   Sun Nov 29 16:46:15 2026 +0000
++
++    GIT_7: pliki na galezi test
++
++commit baf9ced8296333b3f5ad57d7506607155f6a48b7
++Author: Weronika Drobniak <thelessw@gmail.com>
++Date:   Sun Nov 29 16:43:19 2026 +0000
++
++    GIT_6: historia rewizji
++
++commit defecc1d55cdf82d8ce101cc403c2d7af34a8e5e
++Author: Weronika Drobniak <thelessw@gmail.com>
++Date:   Sun Nov 29 16:42:31 2026 +0000
++
++    GIT_5: opis zmian z git diff
++
++commit 2cc1fff4491fd98774ae0334eeddc4f95d853517
++Author: Weronika Drobniak <thelessw@gmail.com>
++Date:   Sun Nov 29 16:13:54 2026 +0000
++
++    GIT_4: dodano README
++
++commit e8e4ea2602be61a9c11989fdec47c42eff0d1b99
++Author: Weronika Drobniak <thelessw@gmail.com>
++Date:   Sun Nov 29 16:13:36 2026 +0000
++
++    GIT_4: usuwanie i przywracanie plikow
++
++commit 1e6b6716c74a095b3974f06261b1d5817cf912a2
++Author: Weronika Drobniak <thelessw@gmail.com>
++Date:   Sun Nov 29 16:12:49 2026 +0000
++
++    GIT_4: dodano pliki statusu
++
++commit c64b4bde7744233db68920aa23114470f7851d7f
++Author: Weronika Drobniak <thelessw@gmail.com>
++Date:   Sun Nov 29 16:12:49 2026 +0000
++
++    GIT_4: dodano wersje GIT i pomysl
