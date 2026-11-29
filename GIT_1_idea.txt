@@ -1,0 +1,9 @@
+Pomysł: wersjonowanie dokumentacji kontroli jakości, weryfikacji i walidacji testów w laboratorium
+
+W laboratorium procedury kontroli jakości, kryteria akceptacji oraz plany i raporty weryfikacji i walidacji testów zmieniają się w czasie, np. po wprowadzeniu nowego testu, aparatu, serii materiału kontrolnego lub aktualizacji norm. Można je przechowywać w repozytorium GIT jako pliki tekstowe (np. TXT, Markdown lub CSV), razem ze skryptami do obliczeń, np. średniej, odchylenia standardowego i współczynnika zmienności.
+
+Każda zmiana byłaby zapisywana jako osobny commit z opisem, co i dlaczego zmieniono. Dzięki temu wiadomo, kto i kiedy wprowadził poprawkę oraz która wersja procedury obowiązywała podczas danej weryfikacji lub walidacji. W razie błędu można wrócić do poprzedniej wersji.
+
+Nową procedurę można przygotować na osobnej gałęzi, dać do sprawdzenia drugiej osobie, a po zatwierdzeniu scalić z gałęzią główną. Zdalne repozytorium pełniłoby funkcję kopii zapasowej i zapewniało zespołowi dostęp do aktualnych plików.
+
+W repozytorium nie byłyby przechowywane żadne dane pacjentów.
