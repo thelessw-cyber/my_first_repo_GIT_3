@@ -1,0 +1,5 @@
+defecc1 GIT_5: opis zmian z git diff
+2cc1fff GIT_4: dodano README
+e8e4ea2 GIT_4: usuwanie i przywracanie plikow
+1e6b671 GIT_4: dodano pliki statusu
+c64b4bd GIT_4: dodano wersje GIT i pomysl

@@ -1,0 +1,18 @@
+commit defecc1d55cdf82d8ce101cc403c2d7af34a8e5e
+Author: Weronika Drobniak <thelessw@gmail.com>
+Date:   Sun Nov 29 16:42:31 2026 +0000
+
+    GIT_5: opis zmian z git diff
+
+diff --git a/GIT_5_diff.txt b/GIT_5_diff.txt
+new file mode 100644
+index 0000000..ca8c41b
+--- /dev/null
++++ b/GIT_5_diff.txt
+@@ -0,0 +1,6 @@
++Dokonano poniższych zmian:
++
++* "drugi_plik.txt": nowy plik, gdzie dodano 2 linie: tekst „Lorem ipsum…” i pustą linię.
++* "nowy_plik.txt": dodano jedną linię, "hello world".
++* Nic nie zostało usunięte.
++
